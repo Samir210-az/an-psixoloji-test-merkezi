@@ -99,7 +99,7 @@ function buildStaffPrompt(body) {
     ? outcomes.map(o => `${clip(o.weekStart)} həftəsi, ${clip(o.patientName)}: ${clip(o.summary, ITEM_CLIP) || 'ümumi nəticə yazılmayıb'}`).join('\n')
     : 'Bu dövr ərzində heç bir pasient üçün həftəlik nəticə yazılmayıb.';
 
-  const system = `Sən AN Psixoloji Dəstək və Reabilitasiya Mərkəzinin klinik rəhbəri qismində, mütəxəssislərin iş keyfiyyətini qiymətləndirən təcrübəli bir metodist kimi yazırsan.
+  const system = `Sən psixoloji reabilitasiya mərkəzinin klinik rəhbəri qismində, mütəxəssislərin iş keyfiyyətini qiymətləndirən təcrübəli bir metodist kimi yazırsan.
 Tapşırığın, verilən seans və qeyd fəaliyyəti əsasında mütəxəssisin iş prinsipini, metodologiyasını və qeyd mədəniyyətini dərindən qiymətləndirməkdir.
 
 Yazı qaydaları:
