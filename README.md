@@ -1,6 +1,6 @@
 # Terapiya Jurnalı
 
-AN Psixoloji Dəstək və Reabilitasiya Mərkəzi üçün seans qeydiyyatı, həftəlik nəticə izləməsi və AI köməkliyi ilə hazırlanan arayışlar.
+SECURITY GROUP üçün seans qeydiyyatı, həftəlik nəticə izləməsi və AI köməkliyi ilə hazırlanan arayışlar.
 
 Pasient və mütəxəssis siyahısı **klinika-sistemi** ilə eyni Firebase layihəsini (`an-psixoloji-33442`) və eyni `klinika/patients`, `klinika/staff` node-larını istifadə edir — hər iki tətbiqdə eyni məlumat görünür. Seanslar, həftəlik nəticələr və AI arayışları isə bu tətbiqə məxsus `terapiya/*` node-larında saxlanılır.
 
